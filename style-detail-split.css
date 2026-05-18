@@ -1,0 +1,85 @@
+body {
+    background-color: #fcf9f5;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    color: #2c2c2c;
+}
+
+.btn-kembali {
+    color: #8c6239;
+    transition: color 0.2s ease-in-out;
+}
+
+.btn-kembali:hover {
+    color: #d4a373;
+}
+
+.tag-kategori {
+    background-color: #fefae0;
+    color: #dda15e;
+    font-size: 0.8rem;
+    letter-spacing: 0.5px;
+    display: inline-block;
+}
+
+.icon-detail {
+    font-size: 2.5rem;
+    color: #dda15e;
+}
+
+/* Kontainer luar video */
+.video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%; /* Rasio standar video 16:9 */
+    height: 0;
+    overflow: hidden;
+    border-radius: 16px; /* Sudut melengkung halus agar elegan */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08); /* Efek bayangan halus */
+    background-color: #000; /* Warna latar belakang hitam saat video dimuat */
+}
+
+/* Mengatur ukuran video lokal di dalamnya */
+.video-wrapper video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Memastikan video memenuhi kotak dengan rapi */
+}
+
+/* Wrapper Video Khusus Responsive */
+.video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.border-dashed {
+    border-bottom: 1px dashed #f0e6df !important;
+}
+
+.list-custom li::before {
+    content: "• ";
+    color: #dda15e;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+/* Mengatur tinggi kolom kanan agar pas dengan video di kiri */
+.kolom-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}

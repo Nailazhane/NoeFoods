@@ -1,0 +1,76 @@
+/* Latar belakang halaman utama (Krem hangat agar senada dengan tema NoeFood) */
+body {
+    background-color: #fcf9f5;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    color: #333;
+}
+
+/* Tombol Kembali */
+.btn-kembali {
+    color: #4a7c59;
+    transition: color 0.2s ease-in-out;
+}
+
+.btn-kembali:hover {
+    color: #2b4f35;
+}
+
+/* Desain Kartu Utama */
+.card-bumbu {
+    border-top: 5px solid #4a7c59 !important; /* Aksen garis hijau tebal di atas kartu */
+}
+
+/* Tag Kategori Hijau Pastel */
+.tag-kategori {
+    background-color: #e8f5e9;
+    color: #4a7c59;
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+}
+
+/* Wadah Lingkaran Ikon */
+.icon-lingkaran {
+    background-color: #f4fff4; /* Senada dengan warna kartu no 2 di halaman utama */
+    width: 60px;
+    height: 60px;
+    border: 1px solid #e8f5e9;
+    flex-shrink: 0; /* Mencegah ikon penyok di layar kecil */
+}
+
+.icon-lingkaran i {
+    font-size: 28px;
+    color: #4a7c59;
+}
+
+/* Judul Bagian */
+.seksi-judul {
+    color: #2b4f35;
+    font-size: 1.1rem;
+}
+
+/* List Kustom */
+.border-dashed {
+    border-bottom: 1px dashed #e8e8e8 !important;
+}
+
+.list-kustom .list-group-item {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.6;
+    padding-top: 14px;
+    padding-bottom: 14px;
+}
+
+.list-kustom li::before {
+    content: "✓ ";
+    color: #4a7c59;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+/* Responsif untuk teks judul di HP */
+@media (max-width: 576px) {
+    .h2-mobile {
+        font-size: 1.5rem !important;
+    }
+}

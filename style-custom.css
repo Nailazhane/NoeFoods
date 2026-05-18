@@ -1,0 +1,47 @@
+/* Latar belakang halaman (cream hangat agar senada dengan nuansa makanan) */
+body {
+    background-color: #fcf9f5;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Tombol Kembali Custom */
+.btn-kembali {
+    color: #8c6239;
+    transition: color 0.2s ease-in-out;
+}
+.btn-kembali:hover {
+    color: #d4a373;
+}
+
+/* Warna Tag Kategori */
+.tag-kategori {
+    background-color: #fefae0;
+    color: #dda15e;
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+}
+
+/* Lingkaran Angka/Simbol Tips */
+.nomor-lingkaran {
+    background-color: #dda15e; /* Kuning kunyit hangat */
+    width: 32px;
+    height: 32px;
+    font-size: 0.9rem;
+}
+
+/* Kustomisasi Tampilan Khusus Halaman Koya */
+.judul-seksi {
+    color: #8c6239;
+    font-size: 1.15rem;
+}
+
+.border-dashed {
+    border-bottom: 1px dashed #f0e6df !important;
+}
+
+.list-bahan li::before {
+    content: "• ";
+    color: #dda15e;
+    font-weight: bold;
+    margin-right: 8px;
+}

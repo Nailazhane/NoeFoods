@@ -1,0 +1,98 @@
+/* Styling Banner Minuman */
+.minuman-hero {
+    /* Ganti URL dengan gambar minuman segar yang menarik */
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), 
+                url('https://i.pinimg.com/736x/e2/8a/d8/e28ad8e4fc08cb085547edb3ae57857a.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0 0 60px 60px; /* Lengkungan khas NoeFood */
+    margin-bottom: 50px;
+}
+
+.tagline {
+    color: #ffc107;
+    letter-spacing: 3px;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* Kartu Resep */
+.card-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.recipe-card {
+    background: white;
+    border-radius: 25px;
+    overflow: hidden;
+    transition: 0.3s ease;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    height: 100%;
+}
+
+.recipe-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+.img-wrapper {
+    position: relative;
+    height: 200px;
+}
+
+.img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.badge-minuman {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #0dcaf0; /* Warna biru cerah segar */
+    color: white;
+    padding: 5px 12px;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.content {
+    padding: 20px;
+}
+
+.origin {
+    font-size: 0.7rem;
+    font-weight: 800;
+    color: #ffc107;
+    margin-bottom: 5px;
+}
+
+.content h5 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: #888;
+    border-top: 1px solid #f0f0f0;
+    padding-top: 15px;
+}
+
+/* Perbaikan warna Navbar agar link terlihat */
+.navbar-nav .nav-link {
+    color: white !important;
+    font-weight: 500;
+}

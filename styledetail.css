@@ -1,0 +1,151 @@
+/* Konfigurasi Warna dan Font Utama */
+:root {
+    --primary-color: #6d4c41; /* Warna cokelat merah khas gudeg */
+    --accent-orange: #fb8c00;
+    --dark-color: #2d3436;
+    --bg-soft: #faf8f5;
+}
+
+body {
+    background-color: var(--bg-soft);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: var(--dark-color);
+}
+
+/* Kartu Utama */
+.main-card {
+    background: white;
+    border: none;
+    border-radius: 40px;
+    overflow: hidden;
+    max-width: 1100px;
+    margin: 40px auto;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.03);
+}
+
+/* Sisi Gambar */
+.img-side {
+    background-color: #f5ebe0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    min-height: 450px;
+}
+
+.img-recipe {
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    border-radius: 30px;
+    filter: drop-shadow(0 15px 30px rgba(0,0,0,0.15));
+}
+
+/* Sisi Konten Teks */
+.content-side {
+    padding: 60px;
+}
+
+.recipe-header {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.2rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 15px;
+}
+
+.section-title {
+    font-weight: 700;
+    font-size: 1.4rem;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    color: #4e342e;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.section-title::after {
+    content: "";
+    flex: 1;
+    height: 2px;
+    background: #eee;
+}
+
+/* Gaya Daftar Bahan */
+.ing-group-title {
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    color: #888;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.ing-list {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 25px;
+}
+
+.ing-list li {
+    padding: 8px 0;
+    border-bottom: 1px solid #f1f1f1;
+    font-size: 0.95rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.ing-list li span:last-child {
+    font-weight: 600;
+    color: #000;
+}
+
+/* Gaya Langkah-Langkah */
+.step-section {
+    background: #fff;
+    padding: 40px 60px;
+}
+
+.step-item {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 25px;
+    padding: 20px;
+    background: #fdfaf8;
+    border-radius: 20px;
+}
+
+.step-num {
+    background: var(--primary-color);
+    color: #fff;
+    min-width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+}
+
+.step-desc b {
+    display: block;
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+/* Kotak Tips */
+.tip-box {
+    background: #fff8e1;
+    border-left: 5px solid #ffc107;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+/* Responsivitas Layar HP */
+@media (max-width: 992px) {
+    .content-side { padding: 30px; }
+    .img-side { min-height: 300px; }
+    .recipe-header { font-size: 2.5rem; }
+}

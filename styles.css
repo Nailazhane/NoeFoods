@@ -1,0 +1,356 @@
+/* base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+}
+
+/* NAVIGATION BAR */
+.nav-link {
+    text-transform: lowercase;
+    font-weight: 500;
+    margin-left: 1.5rem;
+}
+
+.nav-link.active {
+    color: #ffc107 !important;
+}
+
+/* banner */
+.hero-section {
+    position: relative;
+    height: 100vh;
+    background: url('https://i.pinimg.com/1200x/0b/bb/e8/0bbbe8435a1373f6564377a6059cb710.jpg') no-repeat center center/cover;
+    display: flex;
+    background-attachment: fixed;
+    align-items: center;
+    padding: 0 10%;
+    overflow: hidden;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100%;
+    background: linear-gradient(90deg, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0.2) 100%);
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: #fff;
+    max-width: 600px;
+}
+
+.hero-tagline {
+    color: #ffc107;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.9rem;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.hero-content h1 span {
+    color: #ffc107;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    color: #e0e0e0;
+    margin-bottom: 30px;
+}
+
+.btn-jelajah {
+    padding: 12px 30px;
+    background-color: #ffc107;
+    color: #222;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.btn-jelajah:hover {
+    background-color: #fff;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* produk card */
+.recipe-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.recipe-card {
+    background: var(--white, #ffffff);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    border: 1px solid #f0f0f0;
+    height: 100%;
+}
+
+.recipe-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+.img-box {
+    position: relative;
+    height: 200px;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.badge-tag {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #ffc107;
+    color: #000;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 50px;
+    text-transform: uppercase;
+}
+
+.card-body-custom {
+    padding: 20px 20px 10px 20px;
+}
+
+.location {
+    font-size: 0.7rem;
+    font-weight: 800;
+    color: #888;
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+}
+
+.card-body-custom h5 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+.recipe-card .dropdown {
+    padding: 0 20px 20px 20px;
+    position: relative;        
+    z-index: 10;               
+}
+
+.recipe-card .btn-primary {
+    border-radius: 8px;        
+    position: relative;        
+    z-index: 11;               
+}
+
+.dropdown-item {
+    padding: 10px 20px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.dropdown-item:hover {
+    background-color: #f8f9fa;
+    color: #ffc107;
+}
+
+/* --- TAMBAHAN STYLE UNTUK JUDUL SECTION --- */
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #2c3e50;
+    margin-bottom: 8px;
+}
+
+.section-subtitle {
+    font-size: 1rem;
+    color: #7f8c8d;
+    font-weight: 400;
+}
+
+/* testimoni card */
+.bs-review-section {
+    background-color: #fffbf4; 
+    padding: 80px 20px;
+}
+
+.bs-review-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.bs-review-title {
+    font-size: 2rem;
+    color: #2c3e50;
+    font-weight: 700;
+    margin-bottom: 50px;
+}
+
+.bs-review-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px;
+    padding: 10px 0;
+}
+
+.bs-review-card {
+    background-color: #ffffff;
+    border: 1px solid #ebdcc5;
+    border-radius: 12px;
+    padding: 30px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: left;
+    transition: all 0.25s ease;
+}
+
+.bs-review-card:hover {
+    border-color: #e67e22;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(230, 126, 34, 0.05);
+}
+
+.bs-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.bs-icon-quote {
+    font-size: 1.6rem;
+    color: #e67e22;
+    opacity: 0.9;
+}
+
+.bs-review-stars {
+    color: #f1c40f;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+.bs-review-text {
+    font-size: 0.95rem;
+    color: #555555;
+    line-height: 1.6;
+    font-style: italic;
+    margin: 0 0 20px 0;
+    flex-grow: 1;
+}
+
+.bs-review-name {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #333333;
+    font-weight: 600;
+}
+
+/* footer */
+footer {
+    background-color: #b08505;
+    color: white;
+    padding: 40px 20px 20px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-box {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-box h2 {
+    color: #FFD700;
+    margin-bottom: 15px;
+}
+
+.footer-box p {
+    line-height: 1.6;
+}
+
+.footer-box ul {
+    list-style: none;
+}
+
+.footer-box ul li {
+    margin-bottom: 10px;
+}
+
+.footer-box ul li a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.footer-box ul li a:hover {
+    color: #FFD700;
+    padding-left: 5px;
+}
+
+.social {
+    margin-top: 10px;
+}
+
+.social a {
+    text-decoration: none;
+    color: white;
+    font-size: 22px;
+    margin-right: 10px;
+}
+
+.social a:hover {
+    color: #FFD700;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255,255,255,0.3);
+    font-size: 14px;
+}
+
+/* responsif */
+@media (max-width: 992px) {
+    .bs-review-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .bs-review-grid {
+        grid-template-columns: 1fr;
+    }
+}

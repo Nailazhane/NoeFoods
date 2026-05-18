@@ -1,0 +1,97 @@
+/* Hero Banner Sambal */
+.sambal-hero {
+    /* Gunakan gambar bertema cabai/sambal */
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                url('https://i.pinimg.com/1200x/11/38/55/113855c5122bc86c5913ffe070c44578.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0 0 60px 60px; /* Efek melengkung bawah */
+    margin-bottom: 50px;
+}
+
+.tagline {
+    color: #ffc107;
+    letter-spacing: 3px;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* Recipe Cards */
+.card-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.recipe-card {
+    background: white;
+    border-radius: 25px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    height: 100%;
+}
+
+.recipe-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+.img-wrapper {
+    position: relative;
+    height: 200px;
+}
+
+.img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.badge-tag {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #ff4d4d; /* Merah cabai */
+    color: white;
+    padding: 5px 12px;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.content {
+    padding: 20px;
+}
+
+.origin {
+    font-size: 0.7rem;
+    font-weight: 800;
+    color: #ffc107;
+    margin-bottom: 5px;
+}
+
+.content h5 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: #888;
+    border-top: 1px solid #f0f0f0;
+    padding-top: 15px;
+}
+
+/* Navbar links fix */
+.navbar-nav .nav-link {
+    color: white !important;
+}
